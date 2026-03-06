@@ -38,13 +38,18 @@ document.getElementById('intro-title').innerHTML = activeConfig.intro.title;
 document.getElementById('intro-body').innerHTML = activeConfig.intro.body;
 document.getElementById('btn-start').textContent = activeConfig.intro.cta;
 
+document.getElementById('video-intro-title').innerHTML = activeConfig.intro.title;
+document.getElementById('video-intro-body').innerHTML = activeConfig.intro.body;
 document.getElementById('video-title').textContent = activeConfig.video.title || 'वीडियो देखें';
 
 document.getElementById('success-title').innerHTML = activeConfig.success.title;
 document.getElementById('success-subtitle').innerHTML = activeConfig.success.subtitle;
 document.getElementById('success-payout').innerHTML = activeConfig.success.payout;
 document.getElementById('success-note').innerHTML = activeConfig.success.note;
-document.getElementById('btn-close-modal').textContent = activeConfig.success.cta;
+var btnClose = document.getElementById('btn-close-modal');
+btnClose.textContent = activeConfig.success.cta;
+btnClose.classList.remove('btn-primary');
+btnClose.classList.add('btn-link');
 
 // === Video setup ===
 var videoUrl = activeConfig.video.url || '';
@@ -63,7 +68,9 @@ if (videoUrl) {
 
 // === State ===
 var currentQuestion = 0;
-var quizPassed = localStorage.getItem(PASSED_KEY) === 'true';
+localStorage.removeItem(PASSED_KEY);
+localStorage.removeItem(STORAGE_KEY);
+var quizPassed = false;
 var answered = false;
 
 // === DOM refs ===
@@ -93,7 +100,7 @@ function showStep(stepName) {
 // === Init ===
 if (!quizPassed) {
   modalOverlay.classList.add('active');
-  showStep('intro');
+  showStep('video');
 }
 
 // === Start button → go to video ===

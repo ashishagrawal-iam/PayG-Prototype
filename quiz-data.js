@@ -6,7 +6,7 @@
 const defaultPartnerConfig = {
   intro: {
     title: "PayG को समझना ज़रूरी है!",
-    body: 'PayG मॉडल पर काम शुरू करने से पहले, एक <u>छोटा वीडियो</u> देखें और एक <u>क्विज़</u> पूरा करें। इससे आपकी कमाई शुरू होगी।',
+    body: 'PayG मॉडल पर काम शुरू करने से पहले, एक छोटा वीडियो देखें और एक क्विज़ पूरा करें। इससे आपकी कमाई शुरू होगी।',
     cta: "शुरू करें"
   },
   video: {
@@ -15,29 +15,29 @@ const defaultPartnerConfig = {
   },
   quiz: [
     {
-      question: "PayG connection बुक होने के लिए customer सबसे पहले क्या देता है?",
+      question: "PayG कनेक्शन बुक होने के लिए यूज़र सबसे पहले क्या देता है?",
       options: [
-        "₹300 security fee",
-        "₹100 booking fee",
-        "₹500 advance",
-        "₹100 recharge"
+        "₹300 सिक्योरिटी फ़ीस",
+        "₹100 बुकिंग फ़ीस",
+        "₹500 एडवांस",
+        "₹100 रिचार्ज"
       ],
       correct: 1,
-      explanation: "PayG connection बुक करने के लिए customer सबसे पहले ₹100 booking fee देता है।"
+      explanation: "PayG कनेक्शन बुक करने के लिए यूज़र सबसे पहले ₹100 बुकिंग फ़ीस देता है।"
     },
     {
-      question: "Connection लगने के दिन customer को क्या देना होता है?",
+      question: "कनेक्शन लगने के दिन यूज़र को ₹300 किस लिए देने होते हैं?",
       options: [
-        "₹100 booking fee",
-        "₹300 installation fee",
-        "₹300 NetBox security fee",
-        "₹300 recharge"
+        "बुकिंग फ़ीस",
+        "इंस्टॉलेशन फ़ीस",
+        "नेटबॉक्स सिक्योरिटी फ़ीस",
+        "रिचार्ज"
       ],
       correct: 2,
-      explanation: "Connection लगने के दिन customer को ₹300 NetBox security fee देनी होती है।"
+      explanation: "कनेक्शन लगने के दिन यूज़र को ₹300 नेटबॉक्स सिक्योरिटी फ़ीस देनी होती है।"
     },
     {
-      question: "Connection लगने के बाद internet शुरू में कितने दिन चलता है?",
+      question: "कनेक्शन होने पर कितने दिन का नेट मिलता है?",
       options: [
         "1 दिन",
         "2 दिन",
@@ -45,75 +45,74 @@ const defaultPartnerConfig = {
         "7 दिन"
       ],
       correct: 1,
-      explanation: "Connection लगने के बाद internet शुरू में 2 दिन चलता है।"
+      explanation: "कनेक्शन लगने के बाद नेट शुरू में 2 दिन चलता है।"
     },
     {
-      question: "PayG मॉडल में customer internet कैसे चलाता है?",
+      question: "PayG मॉडल में यूज़र नेट कैसे चलाता है?",
       options: [
-        "हर महीने 30 दिन का recharge करना जरूरी है",
-        "customer अपनी जरूरत के अनुसार किसी भी दिन का recharge कर सकता है",
-        "केवल 7 दिन का recharge कर सकता है",
-        "केवल 30 दिन का recharge कर सकता है"
+        "हर महीने 30 दिन का रिचार्ज करना ज़रूरी है",
+        "अपनी ज़रूरत के अनुसार कितने भी दिन का रिचार्ज कर सकता है",
+        "केवल 7 दिन का रिचार्ज कर सकता है",
+        "केवल 30 दिन का रिचार्ज कर सकता है"
       ],
       correct: 1,
-      explanation: "PayG मॉडल में customer अपनी जरूरत के अनुसार किसी भी दिन का recharge कर सकता है।"
+      explanation: "PayG मॉडल में अपनी ज़रूरत के अनुसार कितने भी दिन का रिचार्ज कर सकता है।"
     },
     {
-      question: "Partner को PayG payout पाने के लिए क्या सुनिश्चित करना होता है?",
+      question: "आपको PayG पेआउट पाने के लिए क्या सुनिश्चित करना होता है?",
       options: [
-        "Customer 30 दिन का recharge करे",
-        "ISP recharge पूरे 30 दिन का active रहे",
-        "Customer रोज recharge करे",
-        "Customer 100 Mbps plan ले"
+        "यूज़र 28 दिन का रिचार्ज करे",
+        "आप ISP रिचार्ज 30 दिन का करें",
+        "यूज़र रोज़ रिचार्ज करे"
       ],
       correct: 1,
-      explanation: "Partner को PayG payout पाने के लिए ISP recharge पूरे 30 दिन का active रहना चाहिए।"
+      explanation: "पार्टनर को PayG पेआउट पाने के लिए ISP रिचार्ज पूरे 30 दिन का एक्टिव रहना चाहिए।"
     }
   ],
   success: {
     title: "बधाई हो!",
     subtitle: 'आपने PayG सिस्टम की सभी बातें समझ ली हैं। अब आपको हर <strong>नए सफल इंस्टॉल</strong> पर मिलेंगे',
     payout: "₹300 प्रति नया इंस्टॉल",
-    note: "ध्यान दें: पुराना नियम (churned कस्टमर पर ₹300) अब लागू नहीं है। यह पेआउट सिर्फ नए इंस्टॉल पर मिलेगा।",
-    cta: "आगे बढ़ें"
+    note: "",
+    cta: "ठीक है"
   }
 };
 
 const defaultRohitConfig = {
   intro: {
-    title: "PayG Training — Rohit",
-    body: 'PayG मॉडल की पूरी समझ के लिए यह <u>वीडियो</u> देखें और <u>क्विज़</u> पूरा करें।',
+    title: "PayG को समझना ज़रूरी है!",
+    body: 'PayG मॉडल पर काम शुरू करने से पहले, एक छोटा वीडियो देखें और एक क्विज़ पूरा करें। इससे आपकी कमाई शुरू होगी।',
     cta: "शुरू करें"
   },
   video: {
     url: "PayG_Video_Rohit.mp4",
-    title: "PayG Training — वीडियो देखें"
+    title: "PayG ट्रेनिंग — वीडियो देखें"
   },
   quiz: [
     {
-      question: "Customer connection बुक करते समय क्या देता है?",
+      question: "यूज़र कनेक्शन बुक करते समय क्या देता है?",
       options: [
-        "₹300 security fee",
-        "₹100 booking fee",
-        "₹500 advance",
-        "₹100 recharge"
+        "₹300 सिक्योरिटी फ़ीस",
+        "₹100 बुकिंग फ़ीस",
+        "₹500 एडवांस",
+        "₹100 रिचार्ज"
       ],
       correct: 1,
-      explanation: "Customer connection बुक करते समय ₹100 booking fee देता है।"
+      explanation: "यूज़र कनेक्शन बुक करते समय ₹100 बुकिंग फ़ीस देता है।"
     },
     {
-      question: "Connection लगने के समय customer क्या देता है?",
+      question: "कनेक्शन लगने के समय यूज़र को ₹300 किस लिए देने होते हैं?",
       options: [
-        "₹300 NetBox security fee",
-        "₹300 recharge",
-        "₹100 booking fee",
-        "₹500 advance"
+        "नेटबॉक्स सिक्योरिटी फ़ीस",
+        "रिचार्ज",
+        "बुकिंग फ़ीस",
+        "एडवांस"
       ],
       correct: 0,
-      explanation: "Connection लगने के समय customer ₹300 NetBox security fee देता है।"
+      explanation: "कनेक्शन लगने के समय यूज़र ₹300 नेटबॉक्स सिक्योरिटी फ़ीस देता है।"
     },
     {
-      question: "Connection लगने के बाद internet कितने दिन अपने आप चलता है?",
+      question: "सेटअप होने के कितने दिन तक नेट बिना रिचार्ज किये चलता है?",
       options: [
         "1 दिन",
         "2 दिन",
@@ -121,36 +120,35 @@ const defaultRohitConfig = {
         "10 दिन"
       ],
       correct: 1,
-      explanation: "Connection लगने के बाद internet 2 दिन अपने आप चलता है।"
+      explanation: "कनेक्शन लगने के बाद नेट 2 दिन अपने आप चलता है।"
     },
     {
-      question: "PayG में customer recharge कैसे कर सकता है?",
+      question: "PayG में यूज़र रिचार्ज कैसे कर सकता है?",
       options: [
         "केवल 30 दिन का",
         "केवल 7 दिन का",
-        "अपनी जरूरत के अनुसार किसी भी दिन का",
+        "अपनी ज़रूरत के अनुसार कितने भी दिन का",
         "केवल महीने में एक बार"
       ],
       correct: 2,
-      explanation: "PayG में customer अपनी जरूरत के अनुसार किसी भी दिन का recharge कर सकता है।"
+      explanation: "PayG में अपनी ज़रूरत के अनुसार कितने भी दिन का रिचार्ज कर सकता है।"
     },
     {
-      question: "Customer को ₹300 security fee कब वापस मिलती है?",
+      question: "यूज़र को ₹300 सिक्योरिटी फ़ीस कब वापस मिलती है?",
       options: [
-        "जब customer recharge बंद कर देता है",
-        "जब NetBox वापस करता है और system उसे verify करता है",
-        "30 दिन बाद automatically",
-        "Rohit को वापस देने पर"
+        "जब यूज़र रिचार्ज बंद कर देता है",
+        "जब नेटबॉक्स वापस करता है और सिस्टम उसे वेरिफ़ाई करता है",
+        "30 दिन बाद ऑटोमैटिकली"
       ],
       correct: 1,
-      explanation: "Customer को ₹300 security fee तब वापस मिलती है जब NetBox वापस करता है और system उसे verify करता है।"
+      explanation: "यूज़र को ₹300 सिक्योरिटी फ़ीस तब वापस मिलती है जब नेटबॉक्स वापस करता है और सिस्टम उसे वेरिफ़ाई करता है।"
     }
   ],
   success: {
-    title: "Training Complete!",
+    title: "ट्रेनिंग पूरी हुई!",
     subtitle: 'आपने PayG मॉडल की सभी ज़रूरी बातें समझ ली हैं।',
-    payout: "PayG Certified",
-    note: "अब आप customers को PayG मॉडल के बारे में सही जानकारी दे सकते हैं।",
-    cta: "पूरा हुआ"
+    payout: "PayG सर्टिफ़ाइड",
+    note: "",
+    cta: "ठीक है"
   }
 };
