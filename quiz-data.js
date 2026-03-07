@@ -71,8 +71,8 @@ const defaultPartnerConfig = {
   ],
   success: {
     title: "बधाई हो!",
-    subtitle: 'आपने PayG सिस्टम की सभी बातें समझ ली हैं। अब आपको हर <strong>नए सफल इंस्टॉल</strong> पर मिलेंगे',
-    payout: "₹300 प्रति नया इंस्टॉल",
+    subtitle: 'आपने PayG सिस्टम की सभी बातें समझ ली हैं।',
+    payout: "",
     note: "",
     cta: "ठीक है"
   }
