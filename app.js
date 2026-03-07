@@ -45,6 +45,7 @@ document.getElementById('video-title').textContent = activeConfig.video.title ||
 document.getElementById('success-title').innerHTML = activeConfig.success.title;
 document.getElementById('success-subtitle').innerHTML = activeConfig.success.subtitle;
 document.getElementById('success-payout').innerHTML = activeConfig.success.payout;
+if (!activeConfig.success.payout) document.getElementById('success-payout').style.display = 'none';
 document.getElementById('success-note').innerHTML = activeConfig.success.note;
 var btnClose = document.getElementById('btn-close-modal');
 btnClose.textContent = activeConfig.success.cta;
